@@ -8,7 +8,7 @@ What is Brooks Law, and how does it apply to the story of the productivity trap?
 Brooks Law states that adding more people to a late software project makes it even later. It applies to the productivity trap due to people thinking that adding more people would fix the problem. This doesn't work due to the new people having to deal with the mess and emulate the behaviors that led up to that mess.
 
 Describe The Big Redesign in the Sky. Why does it happen? Why doesn't it work?
-
+The Big Redesign in the sky is when the programmers decide to rewrite the code from scratch. It happens when the old code is a lot harder to read and newer developers struggle to keep up with it. It doesn't work because the old code is already hard enough to read which makes it difficult to add old features to the newer code. It also doesn't work because while the newer system is being created, the old system still has to be maintained which also adds new features and makes it A LOT more harder to add to the newer code.
 
 What is code rot, and why does it happen? Be sure to mention rigitity, fragility, inseparability, and opacity.
 
