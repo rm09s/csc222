@@ -2,10 +2,10 @@ Summarize the story of The Company Killed by Code. What was the product the comp
 In 1998, a company called Sword had made an excellent debugger which parsed C code. Eventually, the market started shifting to C++ instead of C. They rushed to try and make a C++ debugger but it had many bugs and errors due to the code being unreadable and not able to be translated.
 
 Describe The Productivity Trap as presented in the video.
-
+As more and more time passes, your productivity begins to fall due to the mess building up in the code.
 
 What is Brooks Law, and how does it apply to the story of the productivity trap?
-
+Brooks Law states that adding more people to a late software project makes it even later. It applies to the productivity trap due to people thinking that adding more people would fix the problem. This doesn't work due to the new people having to deal with the mess and emulate the behaviors that led up to that mess.
 
 Describe The Big Redesign in the Sky. Why does it happen? Why doesn't it work?
 
